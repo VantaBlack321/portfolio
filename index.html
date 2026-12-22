@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ryan Mondong — Full-Stack Software Engineer & Computer Vision Researcher</title>
+  <meta name="description" content="Portfolio of Ryan Mondong: full-stack software engineer at Nexxup and computer vision researcher at Michigan State University." />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav" aria-label="Main navigation">
+      <a class="nav-brand" href="#top">Ryan Mondong</a>
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <p class="hero-eyebrow">East Lansing, Michigan — from Jakarta, Indonesia</p>
+      <h1>Ryan Mondong</h1>
+      <p class="hero-role">Full-Stack Software Engineer &amp; Computer Vision Researcher</p>
+      <p class="hero-sub">
+        Computer Science at Michigan State University. I build production web apps at
+        Nexxup and measure the insides of pipes with cameras and math in
+        Dr. Congress's research group.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="https://github.com/VantaBlack321" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/ryan-mondong/" target="_blank" rel="noopener">LinkedIn</a>
+        <a class="btn" href="mailto:ryanmondong23@gmail.com">Email</a>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section reveal" id="about">
+      <h2>About</h2>
+      <p>
+        I'm a computer science sophomore at Michigan State University, originally from
+        Jakarta, Indonesia. I ship full-stack features at Nexxup, a music-tech startup
+        in East Lansing, and I do undergraduate research in computer vision —
+        reconstructing 3D geometry from single photos to measure surface damage
+        inside cylindrical pipes.
+      </p>
+      <p>
+        I like software that has to be right: votes, measurements, and other people's
+        data don't forgive sloppy code.
+      </p>
+      <ul class="facts">
+        <li><span>Based in</span> East Lansing, MI</li>
+        <li><span>Focus</span> Full-stack development, computer vision</li>
+        <li><span>Core stack</span> Python, React, Flask, OpenCV</li>
+        <li><span>Open to</span> Summer 2027 internships</li>
+      </ul>
+    </section>
+
+    <!-- Experience -->
+    <section class="section reveal" id="experience">
+      <h2>Experience</h2>
+
+      <article class="card">
+        <div class="card-head">
+          <h3>Nexxup (Imagine Software)</h3>
+          <span class="card-meta">East Lansing, MI</span>
+        </div>
+        <p class="card-role">Software Engineer (Full-Stack) · September 2026 – Present</p>
+        <ul>
+          <li>Built a continuous 0–100 sound classification slider in React, posting updates to an authenticated Flask REST endpoint to track fan votes.</li>
+          <li>Handled concurrent voting submissions using Google Cloud Firestore atomic transactions in Python, deduplicating writes by user UID to update running score averages without race conditions.</li>
+          <li>Optimized a production heat-map query from 7.9 seconds to 53 ms.</li>
+          <li>Weighted artist catalog tags at 5x alongside fan votes (1x) in /discover, populating parent genre nodes for newly added artists with zero community votes.</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <div class="card-head">
+          <h3>Dr. Surya S. C. Congress Research Group, MSU</h3>
+          <span class="card-meta">East Lansing, MI</span>
+        </div>
+        <p class="card-role">Undergraduate Research Assistant · May 2026 – Present</p>
+        <ul>
+          <li>Developed a 3D computer vision pipeline in Python and OpenCV to measure physical surface distress and patch areas on curved pipes from monocular 2D images.</li>
+          <li>Calibrated camera focal parameters using a pinhole model against a 21.6 cm × 27.9 cm target across 5–10 ft distances, achieving a 1.08% average reconstruction error.</li>
+          <li>Solved 3D cylinder axis poses using SVD on collinear viewing rays, verifying physical 5.00 cm reference spacing to 0.0% error before deriving ray–cylinder quadratic surface intersections.</li>
+          <li>Unwrapped non-planar coordinates into 2D space (s = R·θ, z) to compute patch area via the Shoelace formula, matching ground-truth dimensions within 1.0 mm width and 2.3 mm height, with Matplotlib 3D visualizations.</li>
+        </ul>
+      </article>
+
+      <article class="card">
+        <div class="card-head">
+          <h3>EduAll</h3>
+          <span class="card-meta">Jakarta, Indonesia</span>
+        </div>
+        <p class="card-role">Web Development Intern · June 2023 – August 2023</p>
+        <ul>
+          <li>Completed structured technical training in full-stack web fundamentals, practicing client–server workflows using HTML, CSS, JavaScript, and Bootstrap.</li>
+          <li>Developed responsive web prototypes and handled relational data queries using PHP and SQL, paired with Git version control.</li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- Projects -->
+    <section class="section reveal" id="projects">
+      <h2>Projects</h2>
+      <div class="project-grid">
+        <article class="card project">
+          <h3>Cylinder 3D Reconstruction</h3>
+          <p class="card-tags">Python · OpenCV · NumPy · Matplotlib</p>
+          <p>
+            The codebase behind my research: camera calibration, SVD-based pose
+            estimation, and cylindrical unwrapping that turns a single photo of a
+            pipe into a measured surface map.
+          </p>
+          <p class="project-links">
+            <a href="https://github.com/VantaBlack321/cylinder-3d-reconstruction" target="_blank" rel="noopener">GitHub →</a>
+          </p>
+        </article>
+
+        <article class="card project">
+          <h3>Detroit Lions Front Office Simulator</h3>
+          <p class="card-tags">JavaScript · HTML · CSS</p>
+          <p>
+            An interactive roster management web app in vanilla JavaScript with a
+            real NFL $301.2M salary cap: build, waive, and trade players while the
+            cap math keeps you honest.
+          </p>
+          <p class="project-links">
+            <a href="https://github.com/VantaBlack321/lions-front-office-sim" target="_blank" rel="noopener">GitHub →</a>
+            <a href="https://vantablack321.github.io/lions-front-office-sim/" target="_blank" rel="noopener">Live demo →</a>
+          </p>
+        </article>
+
+        <article class="card project">
+          <h3>2D Physics Platformer Game</h3>
+          <p class="card-tags">C# · Unity · Aseprite</p>
+          <p>
+            A complete platformer with raycast-based collision, wall jumping, and
+            custom jump buffering, plus hand-drawn pixel-art sprites and frame
+            animations. Demoed live to an audience of 50+ peers.
+          </p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section reveal" id="skills">
+      <h2>Skills</h2>
+      <div class="skills-grid">
+        <div class="card skill-group">
+          <h3>Languages</h3>
+          <ul class="chips">
+            <li>Python</li><li>C#</li><li>JavaScript</li><li>SQL</li><li>PHP</li><li>HTML/CSS</li>
+          </ul>
+        </div>
+        <div class="card skill-group">
+          <h3>Frameworks &amp; Libraries</h3>
+          <ul class="chips">
+            <li>Flask</li><li>React</li><li>OpenCV</li><li>NumPy</li><li>Matplotlib</li><li>Pillow (PIL)</li><li>Bootstrap</li>
+          </ul>
+        </div>
+        <div class="card skill-group">
+          <h3>Developer Tools</h3>
+          <ul class="chips">
+            <li>Google Cloud Firestore</li><li>Git</li><li>GitHub</li><li>VS Code</li><li>Unity</li><li>Aseprite</li><li>Docker</li>
+          </ul>
+        </div>
+        <div class="card skill-group">
+          <h3>Concepts</h3>
+          <ul class="chips">
+            <li>RESTful APIs</li><li>Database Transactions &amp; Concurrency</li><li>Computer Vision</li><li>Object-Oriented Programming</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education -->
+    <section class="section reveal" id="education">
+      <h2>Education</h2>
+      <article class="card">
+        <div class="card-head">
+          <h3>Michigan State University — College of Engineering</h3>
+          <span class="card-meta">East Lansing, MI</span>
+        </div>
+        <p class="card-role">Bachelor of Science, Computer Science · August 2025 – May 2029</p>
+        <ul>
+          <li>Dean's List, Spring 2026.</li>
+        </ul>
+      </article>
+    </section>
+
+    <!-- Contact -->
+    <section class="section reveal" id="contact">
+      <h2>Contact</h2>
+      <p>
+        I'm open to Summer 2027 internship opportunities, and always up for talking
+        shop about full-stack development or computer vision.
+      </p>
+      <div class="hero-actions">
+        <a class="btn btn-primary" href="mailto:ryanmondong23@gmail.com">ryanmondong23@gmail.com</a>
+        <a class="btn" href="https://github.com/VantaBlack321" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="https://www.linkedin.com/in/ryan-mondong/" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="year"></span> Ryan Mondong. Built with vanilla HTML, CSS &amp; JavaScript — no frameworks.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
